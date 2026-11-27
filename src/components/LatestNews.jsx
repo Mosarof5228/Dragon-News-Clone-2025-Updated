@@ -8,7 +8,7 @@ const LatestNews = () => {
       <Marquee pauseOnHover={true} speed={100} className="space-x-10">
         <Link to="/news">
           Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aliquid,
-          illum.
+          illum.....
         </Link>
         <Link to="/news">
           Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aliquid,

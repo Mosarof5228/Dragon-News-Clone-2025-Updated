@@ -12,7 +12,7 @@ const FindUs = () => {
           <FaInstagram></FaInstagram> Instagram
         </button>
         <button className="btn join-item justify-start">
-          <FaFacebook></FaFacebook> Facebook
+          <FaFacebook></FaFacebook> fACEBOOK
         </button>
       </div>
     </div>
