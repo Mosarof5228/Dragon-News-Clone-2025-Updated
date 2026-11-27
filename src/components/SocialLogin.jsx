@@ -5,10 +5,10 @@ const SocialLogin = () => {
       <h2 className="font-semibold mb-3">Login with</h2>
       <div className="*:w-full space-y-2">
         <button className="btn ">
-          <FaGoogle></FaGoogle> Login with Google
+          <FaGoogle></FaGoogle> Sign in using Google
         </button>
         <button className="btn ">
-          <FaGithub></FaGithub> Login with Github
+          <FaGithub></FaGithub> Sign in using Github
         </button>
       </div>
     </div>
