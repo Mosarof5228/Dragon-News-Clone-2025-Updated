@@ -56,7 +56,7 @@ console.log(location);
             error.login && <label className="text-red-500 py-2 text-sm">{error.login}</label>
           }
           <label className="label">
-            <a href="#" className="label-text-alt link link-hover">Forgot Your password?</a>
+            <a href="#" className="label-text-alt link link-hover">Forgot password?</a>
           </label>
         </div>
         <div className="form-control mt-6">
