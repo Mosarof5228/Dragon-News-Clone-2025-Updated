@@ -107,7 +107,7 @@ const Register = () => {
         </form>
         <p className="text-center">
           {" "}
-          Already Have An Account ?{" "}
+          Already Registered?{" "}
           <Link className="text-red-500 font-bold" to="/auth/login">
             Login
           </Link>
