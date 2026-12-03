@@ -63,7 +63,7 @@ console.log(location);
           <button className="btn btn-neutral">Login</button>
         </div>
       </form>
-    <p className="text-center">  Dont’t Have An Account ? <Link className="text-red-500 font-bold" to='/auth/register'>Register</Link></p>
+    <p className="text-center">  Not Registered Yet? <Link className="text-red-500 font-bold" to='/auth/register'>Register</Link></p>
     </div>
         </div>
     );
