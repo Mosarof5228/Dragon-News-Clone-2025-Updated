@@ -11,7 +11,7 @@ const HomeLayout = () => {
       <header>
         <Header></Header>
         <section className="w-11/12 mx-auto ">
-          <LatestNews></LatestNews>
+          <LatestNeWs></LatestNeWs>
         </section>
       </header>
       <nav className="w-11/12 mx-auto py-2">
